@@ -1,0 +1,39 @@
+
+/* Expanded product cards and professional portfolio */
+.intro-main h1{font-size:clamp(31px,4.3vw,54px);letter-spacing:-.055em;line-height:1.1}.intro-main h1 .muted{font-size:.68em;letter-spacing:-.045em}
+.expanded-products{display:grid;gap:12px}
+.expanded-card{display:grid;grid-template-columns:minmax(0,0.91fr) minmax(0,1.09fr);gap:26px;padding:26px;align-items:center;border-color:var(--line);transform:none!important}
+.expanded-card:hover{border-color:color-mix(in srgb,var(--accent),var(--line) 50%)}
+.card-copy{display:grid;gap:12px;min-width:0}
+.card-label .version-pill{padding:4px 9px;border-radius:7px;background:var(--soft);color:var(--text);letter-spacing:0}
+.expanded-card .app-icon{width:50px;height:50px}
+.expanded-card h3{font-size:29px}
+.expanded-card .product-title p{font-size:14px}
+.card-description{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+.card-features{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13px}
+.card-features li{display:flex;gap:8px;align-items:baseline}
+.card-features li:before{content:'';width:6px;height:6px;background:var(--accent);border:1px solid color-mix(in srgb,var(--accent),var(--text) 20%);border-radius:50%;flex:none}
+.card-copy .platforms{margin:0;gap:5px}.card-copy .platforms span{padding:3px 8px}
+.card-actions{gap:8px}
+.card-visual{position:relative;min-height:300px;background:var(--soft);border:1px solid var(--line);border-radius:15px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card-visual .desktop-preview{display:block;width:100%;max-height:320px;object-fit:contain;border-radius:10px}
+.card-visual.with-mobile{padding:14px 16% 14px 14px}
+.card-visual.with-mobile .desktop-preview{box-shadow:0 2px 10px #0002;max-height:none}
+.card-visual .phone-preview{position:absolute;right:10px;bottom:12px;width:24%;max-height:90%;object-fit:contain;border-radius:10px;box-shadow:0 5px 18px #0003}
+.product-dashboard .card-visual{background:#171c19}
+.portfolio-section{scroll-margin-top:20px}
+.portfolio-intro{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.portfolio-intro h3{font-size:25px;letter-spacing:-.035em;line-height:1.2;margin:0 0 8px}
+.portfolio-intro p,.experience-card p{color:var(--muted);margin:0;font-size:14px}
+.skill-list{display:grid;gap:12px;align-content:start}.skill-list>div{display:flex;gap:6px;flex-wrap:wrap}
+.skill-list>div>span{font-size:12px;padding:5px 9px;background:var(--soft);border:1px solid var(--line);border-radius:7px}
+.experience-head h2{font-size:21px}
+.experience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.experience-card{padding:20px}.experience-card h3{font-size:20px;line-height:1.2;margin:12px 0 5px;letter-spacing:-.03em}
+.experience-card h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.experience-card .eyebrow{font-size:10px;letter-spacing:.5px}
+.experience-index{display:grid;place-items:center;background:var(--soft);width:25px;height:25px;border-radius:6px;flex:none}
+@media(max-width:850px){.expanded-card{grid-template-columns:1fr;gap:16px}.card-visual{min-height:0;aspect-ratio:16/9}.card-visual .desktop-preview{max-height:100%;object-fit:contain}.experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-intro{grid-template-columns:1fr}}
+@media(max-width:620px){.expanded-card{padding:17px;gap:13px}.expanded-card h3{font-size:24px}.expanded-card .app-icon{width:42px;height:42px}.card-copy{gap:10px}.card-visual{aspect-ratio:16/10}.card-visual.with-mobile{padding:8px 18% 8px 8px}.card-visual .phone-preview{right:7px;bottom:7px;width:24%}.experience-grid{grid-template-columns:1fr}.experience-card{padding:16px}.portfolio-intro{gap:16px}.portfolio-intro h3{font-size:22px}.intro-main h1{font-size:37px}}
+@media(max-width:350px){.top nav a:first-child{display:none}.intro-main h1{font-size:32px}}
+

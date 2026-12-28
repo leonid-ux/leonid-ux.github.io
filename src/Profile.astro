@@ -1,0 +1,19 @@
+---
+const {lang}=Astro.props;
+const i=lang==='ru'?1:0;
+const t=(en,ru)=>i?ru:en;
+const positions=[
+ {name:'DCMSys',href:'https://dcmsys.com/',tag:['Healthcare / Lead UX/UI Designer','Медицина / Lead UX/UI Designer'],body:['Medical interfaces, design-system development and component unification for complex software.','Проектирование медицинских интерфейсов, развитие дизайн-системы и унификация компонентов сложного ПО.']},
+ {name:'Scarlett and Monarch',href:'https://websm.io/',tag:['CMS / Enterprise','CMS / Enterprise'],body:['More than three years of designing and developing content management interfaces.','Более трёх лет проектирования и разработки интерфейсов систем управления контентом.']},
+ {name:'Мособлгаз',href:'https://mosoblgaz.ru/',tag:['Process automation','Автоматизация процессов'],body:['Application for consumer services, maintenance and equipment repair.','Приложение для управления услугами, техническим обслуживанием и ремонтом оборудования.']},
+ {name:'Visiology / Polymedia',href:'https://ru.visiology.su/',tag:['Data visualization','Визуализация данных'],body:['Interfaces and graphical components for video walls, projection equipment and Polywall systems.','Интерфейсы и графические компоненты для видеостен, проекционного оборудования и Polywall.']},
+ {name:'OpenMetering',href:null,tag:['IoT / Sweden','IoT / Швеция'],body:['Mobile and web interfaces for visualizing and analyzing communication data.','Мобильные и веб-интерфейсы для визуализации и анализа данных коммуникационных цепочек.']},
+ {name:'Staq Digital',href:'https://staq.ru/',tag:['Enterprise software','Корпоративное ПО'],body:['Web and mobile interfaces for enterprise operational automation.','Веб- и мобильные интерфейсы платформы автоматизации операционных процессов.']}
+];
+---
+<section id="portfolio" class="portfolio-section">
+ <div class="section-head"><div><span class="eyebrow">{t('PRODUCT DESIGN / DESIGN SYSTEMS','ПРОДУКТОВЫЙ ДИЗАЙН / ДИЗАЙН-СИСТЕМЫ')}</span><h2>{t('Professional portfolio','Профессиональное портфолио')}</h2></div><a class="textlink" href="https://leonidts.tilda.ws/">{t('View full portfolio','Открыть портфолио')} ↗</a></div>
+ <div class="tile portfolio-intro"><div><h3>{t('Making complex systems feel simple.','Делаю сложные системы понятными.')}</h3><p>{t('I develop UX logic and scalable design systems for data-rich, high-complexity digital products. My work spans healthcare, enterprise software, CMS, IoT and industrial automation. I bring design and development together, from product ideas and prototyping to working interfaces.','Разрабатываю UX-логику и масштабируемые дизайн-системы для цифровых продуктов с большим объёмом данных и сложными процессами. Мой опыт охватывает медицинское ПО, корпоративные системы, CMS, IoT и промышленную автоматизацию. Объединяю дизайн и разработку от идеи и прототипа до работающего интерфейса.')}</p></div><div class="skill-list"><span class="eyebrow">{t('Core expertise','Компетенции')}</span><div>{['Product Design','UX/UI','Design Systems','Data Visualization','Prototyping','Responsive Design','HTML/CSS','Git'].map(s=><span>{s}</span>)}</div><div class="socials"><a href="https://www.figma.com/@leonid">Figma ↗</a><a href="https://dribbble.com/lets">Dribbble ↗</a></div></div></div>
+ <div class="section-head experience-head"><h2>{t('Selected experience','Профессиональный опыт')}</h2><span>{t('Selected companies & products','Компания и продукт')}</span></div>
+ <div class="experience-grid">{positions.map((x,n)=><article class="tile experience-card"><span class="eyebrow"><span class="experience-index">{String(n+1).padStart(2,'0')}</span>{x.tag[i]}</span><h3>{x.href?<a href={x.href}>{n===2?t('Mosoblgaz','Мособлгаз'):x.name} ↗</a>:x.name}</h3><p>{x.body[i]}</p></article>)}</div>
+</section>
