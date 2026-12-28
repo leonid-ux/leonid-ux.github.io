@@ -1,0 +1,499 @@
+{
+  "todo": {
+    "releases": [
+      {
+        "tag": "v0.5.1",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.5.1-android.apk",
+            "size": 6707879,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.5.1/Lets-Todo-0.5.1-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.5.1.exe",
+            "size": 92517928,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.5.1/Lets-Todo-Setup-0.5.1.exe"
+          }
+        ],
+        "body": "# Что нового в 0.5.1\n\n- Новый адаптивный интерфейс Windows с календарём и панелью деталей.\n- Обновлены Android-виджеты: тема, прозрачность, выполненные задачи и таймеры.\n- Настраиваемый умный ввод задач.\n- Резервное копирование и более надёжная синхронизация.\n- Редактирование сессий таймера и ускорение работы графиков.\n\n## What’s new in 0.5.1\n\n- New adaptive Windows layout with a calendar and detail pane.\n- Updated Android widgets: themes, opacity, completed tasks, and timers.\n- Customizable smart task input.\n- Backups and more reliable sync.\n- Timer session editing and faster charts.\n",
+        "date": "2026-12-22T08:30:08Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.5.1",
+        "title": "Lets Todo 0.5.1"
+      },
+      {
+        "tag": "v0.5.0",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.5.0-android.apk",
+            "size": 6671625,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.5.0/Lets-Todo-0.5.0-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.5.0.exe",
+            "size": 92502486,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.5.0/Lets-Todo-Setup-0.5.0.exe"
+          }
+        ],
+        "body": "# Что нового в 0.5.0\n\n- Задачи, привычки и таймеры в одном списке: подзадачи на главной, гибкое расписание таймеров.\n- Создавайте задачи и привычки в общей форме. Личные записи остаются на устройстве.\n- Локальная синхронизация до пяти устройств через основное устройство, с QR и ручным кодом.\n- Обновлены фильтры, настройки, экспорт и управление данными.\n\n## What’s new in 0.5.0\n\n- Tasks, habits, and timers share one list, with inline subtasks and flexible timer schedules.\n- Create tasks and habits in one form. Private entries stay on the device.\n- Sync up to five devices on a local network through the main device, using a QR code or manual code.\n- Updated filters, settings, exports, and data management.\n",
+        "date": "2026-12-21T11:32:38Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.5.0",
+        "title": "Lets Todo 0.5.0 - Windows & Android"
+      },
+      {
+        "tag": "v0.4.6",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.4.6-android.apk",
+            "size": 6656309,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.6/Lets-Todo-0.4.6-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.4.6.exe",
+            "size": 92493670,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.6/Lets-Todo-Setup-0.4.6.exe"
+          }
+        ],
+        "body": "# Что нового в 0.4.6\r\n\r\n- Переключение дней и периодов перенесено в заголовок экрана задач. Календарь можно свернуть отдельной кнопкой; «Сегодня» доступно и на текущей дате.\r\n- На главной улучшены читаемость названий и галочки задач и привычек. Подзадачи можно отмечать в списке, а редактировать и удалять — только внутри карточки задачи.\r\n- На Windows унифицированы верхняя панель и отступы внутренних экранов. Полоса прокрутки больше не сдвигает вкладки; длинные названия вкладок сокращаются с троеточием.\r\n- Настройки приложения приведены к единому формату: название и пояснение слева, управление справа.\r\n- Обновлена статистика: единый календарь активности с пролистыванием месяцев, сводка за всё время и записи выбранного дня. Календарь использует общие компоненты с привычками.\r\n- На Android улучшены размеры областей нажатия и выравнивание кнопок привычек.\r\n\r\n## What’s new in 0.4.6\r\n\r\n- Moved day and period navigation into the task header. Collapse the calendar with a separate button; Today remains available on the current date.\r\n- Improved task title readability and task and habit checkmarks on the main screen. Mark subtasks complete in the list; edit or delete them inside the task details.\r\n- Unified the Windows title bar and spacing across internal screens. The scrollbar no longer shifts tabs, and long settings tab labels use an ellipsis.\r\n- Standardized app settings rows: name and description on the left, control on the right.\r\n- Redesigned Statistics with a shared activity calendar, month navigation, all-time totals, and records for the selected day. Statistics and habits reuse calendar components.\r\n- Improved touch targets and button alignment for habits on Android.\r\n\n\n**Full Changelog**: https://github.com/leonid-ux/lets-todo/compare/v0.4.5...v0.4.6",
+        "date": "2026-12-16T15:57:50Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.4.6",
+        "title": "Lets Todo 0.4.6 — Windows & Android"
+      },
+      {
+        "tag": "v0.4.5",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.4.5-android.apk",
+            "size": 6649757,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.5/Lets-Todo-0.4.5-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.4.5.exe",
+            "size": 92489261,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.5/Lets-Todo-Setup-0.4.5.exe"
+          }
+        ],
+        "body": "# Что нового в 0.4.5\r\n\r\n- Черновик задачи можно раскрыть на весь экран и вернуться обратно без потери текста, ссылки, подписи, тегов и вручную выбранных параметров.\r\n- Обновлены расположение кнопок разворачивания и добавления задачи и оформление полноэкранной формы на Desktop и Android.\r\n- В Windows сохраняются размер, положение и развёрнутое состояние главного окна между запусками.\r\n- В настройках Windows добавлен запуск приложения при входе в систему.\r\n- Добавлена навигация назад и вперёд дополнительными кнопками мыши. Улучшено закрытие всплывающих меню при переходах.\r\n\r\n## What’s new in 0.4.5\r\n\r\n- Expand a task draft to full screen and return without losing its title, link, description, tags, or manually selected properties.\r\n- Updated the expand and add button layout and full-screen task form on Desktop and Android.\r\n- Windows remembers the main window size, position, and maximized state between launches.\r\n- Added a Windows setting to launch the app at login.\r\n- Added back and forward navigation using extra mouse buttons. Improved popover dismissal during navigation.\r\n\n\n**Full Changelog**: https://github.com/leonid-ux/lets-todo/compare/v0.4.4...v0.4.5",
+        "date": "2026-12-16T08:17:41Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.4.5",
+        "title": "Lets Todo 0.4.5 — Windows & Android"
+      },
+      {
+        "tag": "v0.4.4",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.4.4-android.apk",
+            "size": 6647357,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.4/Lets-Todo-0.4.4-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.4.4.exe",
+            "size": 92487012,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.4/Lets-Todo-Setup-0.4.4.exe"
+          }
+        ],
+        "body": "# Что нового в 0.4.4\r\n\r\n- Управление тегами открывается отдельным экраном. Теги можно создавать, переименовывать и удалять через меню действий; рядом показано количество доступных задач с этим тегом.\r\n- Переименование тега обновляет связанные задачи и фильтры. Удаление снимает тег с задач, сохраняя сами задачи.\r\n- Улучшен ввод ссылок при создании и редактировании задач: адрес остаётся обычным текстом во время набора и превращается в компактную ссылку после завершения ввода или вставки.\r\n- Сохранены полный адрес ссылки, положение курсора, отмена ввода и распознавание даты и времени рядом со ссылкой.\r\n- Обновлены оформление выбора тегов и адаптация экрана управления тегами для узких окон, светлой и тёмной тем.\r\n\r\n## What’s new in 0.4.4\r\n\r\n- Tag management opens in a dedicated screen. Create, rename, and delete tags from their action menus; each row shows the number of accessible tasks using the tag.\r\n- Renaming a tag updates related tasks and filters. Deleting a tag removes it from tasks while keeping the tasks themselves.\r\n- Improved link entry when creating or editing tasks: URLs stay editable while typing and become compact links after completing the address or pasting it.\r\n- Full URLs, cursor position, undo, and date/time recognition alongside links are preserved.\r\n- Updated tag selection styling and tag management layouts for narrow windows and both light and dark themes.\r\n\n\n**Full Changelog**: https://github.com/leonid-ux/lets-todo/compare/v0.4.3...v0.4.4",
+        "date": "2026-12-15T23:19:34Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.4.4",
+        "title": "Lets Todo 0.4.4 — Windows & Android"
+      },
+      {
+        "tag": "v0.4.3",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.4.3-android.apk",
+            "size": 6645113,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.3/Lets-Todo-0.4.3-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.4.3.exe",
+            "size": 92485407,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.3/Lets-Todo-Setup-0.4.3.exe"
+          }
+        ],
+        "body": "# Что нового в 0.4.3\r\n\r\n- Обновлены окна выбора даты, времени, напоминания, важности и повтора задачи. Выбранные значения можно изменить прямо в строках свойств.\r\n- В свойствах привычек обновлены выбор цели, времени и расписания: каждый день, по дням недели, несколько раз за неделю, ежемесячно или ежегодно.\r\n- События поддерживают разовую дату, ежедневные, недельные, ежемесячные и ежегодные повторы. События без даты сохраняют свободные отметки.\r\n- Исправлен расчёт ежемесячных и ежегодных повторений задач, привычек и событий: если нужного числа нет, используется последний день месяца с сохранением исходного числа.\r\n- Умный ввод распознаёт ежегодные повторы на русском и английском. Обновлены календари, иконки и оформление свойств в светлой и тёмной темах.\r\n\r\n## What’s new in 0.4.3\r\n\r\n- Updated task date, time, reminder, priority, and recurrence pickers. Change selected values directly from property rows.\r\n- Updated habit goal, time, and schedule controls: daily, selected weekdays, a weekly target, monthly, or yearly.\r\n- Events support a one-off date and daily, weekly, monthly, or yearly recurrence. Undated events keep their flexible activity marks.\r\n- Corrected monthly and yearly recurrence for tasks, habits, and events: when a day is missing, use the last day of the month while retaining the original day.\r\n- Smart entry recognizes yearly recurrence in Russian and English. Updated calendars, icons, and property styling in light and dark themes.\r\n\n\n**Full Changelog**: https://github.com/leonid-ux/lets-todo/compare/v0.4.2...v0.4.3",
+        "date": "2026-12-15T19:36:38Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.4.3",
+        "title": "Lets Todo 0.4.3 — Windows & Android"
+      },
+      {
+        "tag": "v0.4.2",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.4.2-android.apk",
+            "size": 6637099,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.2/Lets-Todo-0.4.2-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.4.2.exe",
+            "size": 92479930,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.2/Lets-Todo-Setup-0.4.2.exe"
+          }
+        ],
+        "body": "# Что нового в 0.4.2\n\n- Календарь задач открывается нажатием на заголовок даты. Переключение дней и недель находится внутри календаря.\n- При создании и редактировании задач дата, время, напоминание, приоритет, повтор и теги показаны отдельными строками.\n- Обновлены карточки и редакторы привычек, событий и таймеров. Подпись можно добавить при создании записи и изменить в карточке.\n- В разделе синхронизации видно время последнего подключения. К одному ПК можно подключить до четырёх Android-устройств. При отключении с Android по активному соединению устройство удаляется из списка на ПК.\n\n## What’s new in 0.4.2\n\n- Open the task calendar from the date heading. Day and week navigation is inside the calendar.\n- Date, time, reminder, priority, recurrence, and tags are shown as separate rows when creating or editing tasks.\n- Updated the details and editors for habits, events, and timers. Add a description when creating an entry and edit it from its details.\n- Sync settings show when devices last connected. Pair up to four Android devices with one PC. Unpairing from a connected Android device also removes it from the PC's list.\n",
+        "date": "2026-12-15T13:06:22Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.4.2",
+        "title": "Lets Todo 0.4.2 — Windows & Android"
+      },
+      {
+        "tag": "v0.4.1",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.4.1-android.apk",
+            "size": 6628283,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.1/Lets-Todo-0.4.1-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.4.1.exe",
+            "size": 92473922,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.1/Lets-Todo-Setup-0.4.1.exe"
+          }
+        ],
+        "body": "# Что нового в 0.4.1\n\n- Фильтры задач собраны в одной панели. В ней можно выбрать теги, важность и режим «Обычные» или «Личные».\n- Черновик задачи можно сбросить прямо в поле быстрого добавления. Задачу можно перенести в личные из её меню.\n- Выбор языка и темы теперь виден целиком в настройках. Обновлено оформление кнопок, меню и уведомлений.\n- Уведомления о синхронизации, обновлениях и отмене действий можно закрыть свайпом.\n- На Android обновлена кнопка отмены в QR-сканере.\n\n## What’s new in 0.4.1\n\n- Task filters share one panel for tags, priority, and Regular or Private mode.\n- Discard a draft directly from quick entry. Make a task private from its menu.\n- All language and theme options are visible in Settings. Buttons, menus, and notices have updated styling.\n- Swipe to dismiss sync, update, and undo notices.\n- Updated the cancel button in the Android QR scanner.\n",
+        "date": "2026-12-13T16:57:44Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.4.1",
+        "title": "Lets Todo 0.4.1 — Windows & Android"
+      },
+      {
+        "tag": "v0.4.0",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.4.0-android.apk",
+            "size": 6624057,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.0/Lets-Todo-0.4.0-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.4.0.exe",
+            "size": 92471761,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.4.0/Lets-Todo-Setup-0.4.0.exe"
+          }
+        ],
+        "body": "# Что нового в 0.4.0\n\n- **Языки.** Интерфейс доступен на русском и английском. Язык меняется в настройках. Быстрое добавление задач распознаёт даты, время и повторы и в английских фразах, например «Call Alex tomorrow at 3 pm».\n- **Темы.** В настройках можно выбрать светлую, тёмную или системную тему. Системная тема подстраивается под оформление Windows или Android.\n\n## What’s new in 0.4.0\n\n- **Languages.** The interface is available in English and Russian. Switch languages in Settings. Quick task entry now understands dates, times, and recurring schedules in English phrases like “Call Alex tomorrow at 3 pm.”\n- **Themes.** Choose Light, Dark, or System in Settings. System follows the appearance of Windows or Android.\n",
+        "date": "2026-12-13T09:38:57Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.4.0",
+        "title": "Lets Todo 0.4.0 — Windows & Android"
+      },
+      {
+        "tag": "v0.3.2",
+        "assets": [
+          {
+            "name": "Lets-Todo-0.3.2-android.apk",
+            "size": 6594356,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.3.2/Lets-Todo-0.3.2-android.apk"
+          },
+          {
+            "name": "Lets-Todo-Setup-0.3.2.exe",
+            "size": 92451788,
+            "url": "https://github.com/leonid-ux/lets-todo/releases/download/v0.3.2/Lets-Todo-Setup-0.3.2.exe"
+          }
+        ],
+        "body": "# Что нового в 0.3.2\n\n- Обновлены меню аккаунта, фильтры задач и переключение дат. Из меню аккаунта можно сразу открыть архив, статистику, настройки или синхронизацию.\n- Активный личный режим отмечен в списке задач. Его можно выключить нажатием на индикатор.\n- На Android добавлена разблокировка приложения и личных записей средствами телефона. Эти настройки включаются отдельно.\n- Обновлён экран сканирования QR-кода для подключения Android к компьютеру.\n",
+        "date": "2026-12-12T19:49:25Z",
+        "url": "https://github.com/leonid-ux/lets-todo/releases/tag/v0.3.2",
+        "title": "Lets Todo 0.3.2 — Windows & Android"
+      }
+    ],
+    "checked": "2026-12-28T14:43:42.8543215Z"
+  },
+  "dashboard": {
+    "releases": [
+      {
+        "tag": "v0.6.7",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.6.7.exe",
+            "size": 90395116,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.6.7/LetsDashboard-Setup-0.6.7.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.6.7\n\n- SIMAGIC EVO Pro: lighting effects are now displayed as rows. The color picker comes before the name; Steady and Blink use a segmented control. The interval stays visible and is editable only in Blink mode.\n- GT Neo LED: removed the separate LED Zones tab. Static colors, gradients, and encoder lighting controls are available in Settings.\n- Overlay: all 14 widgets are organized into expandable rows with quick Enabled and Show outside the car switches, a compact Test button, live previews, and detailed settings. Radar and Slow Car options are now inside their respective rows.\n- Overlay previews: actual widget styles, segmented scenario selection, transparent backgrounds, automatic height, and 1:1 scale when space permits. Demo tables use fictional driver names and the player name from the Dashboard profile.\n- Standing and Relative: redesigned tables, tire, PIT, Out Lap, lapped and MIC badges, colored SR and iRating changes. Radio activity is based on SDK data. Standing adds a leader gap and configurable column order; Relative keeps the gap to the player.\n- Standing and Relative options: independently toggle the header, column headings, footer, their indicators, ratings, and tires. Relative retains a fixed column order with empty rows and a waiting-for-data state. SR/iRating alignment is corrected, and the rating prediction now sits directly after the rating.\n- Standing: smooth digit rolling for Last and Best without vertical shifts; improved Last is green and the fastest Best is purple. MIC fades in and out without shifting the driver name.\n- Fuel: six key readings in two rows, a rounded bar with a visible empty portion, a color-coded fuel balance, and digit animations without height jumps. Compact P/Q/R and Open/Fixed badges in the footer.\n- Dashboard: current racing-week iRating and Safety Rating changes stay visible on the chart before the week ends, even when the interval is narrow.\n- Data sources: the sidebar button aligns with the other navigation items and shows an iRacing or RaceRoom tag for the active source.\n- Added initial RaceRoom live telemetry through shared memory. The source can be selected manually or automatically; RaceRoom session archiving is not yet available, and widgets without the required data stay hidden.\n- Overlay: Test and Reset positions use the same standard button style as the update settings.\n- Fixed rapid overlay settings saves: a failed request no longer rolls back later edits. EVO Pro scanning no longer enables controls after the module is disabled.\n- Overlay previews are unloaded when the window is hidden; geometry updates follow content changes instead of every demo frame. Added demo caching, updates limited to changed cards, and a unified widget catalog. Standing, Relative, Fuel and Pedals scenarios reset their data without reloading the widget.\n- Expanded pre-release checks for previews, hidden-widget restoration, and settings persistence. Demo reset hooks are registered only in browser preview mode.\n",
+        "date": "2026-12-24T19:11:19Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.6.7",
+        "title": "Lets Dashboard 0.6.7"
+      },
+      {
+        "tag": "v0.6.6",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.6.6.exe",
+            "size": 90382228,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.6.6/LetsDashboard-Setup-0.6.6.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.6.6\n\n- **Dashboard:** iRating and Safety Rating charts now mark season boundaries with solid lines, alongside dashed weekly separators. Activity and series statistics reuse unchanged data when a session is added or updated.\n- **Season and archive:** Empty test sessions without completed laps or a race result no longer create a series row on the dashboard; the sessions remain in the archive. Reopened archive sections reuse cached data, and track maps load as they approach the visible area.\n- **Overlays:** Relative shows full driver names. The Session widget follows live overtakes, uses class position in multiclass races, and highlights the current incident count in red.\n- **Devices and windows:** Repeated window-position saves and HID discovery work were reduced. VoCore reuses frame buffers, while Dashboard XL detects whether iRacing is running through the Windows API instead of launching `tasklist.exe` periodically.\n- **Custom editor:** Undo and Redo store changed elements instead of copying the entire layout on every step.\n",
+        "date": "2026-12-18T13:05:55Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.6.6",
+        "title": "Lets Dashboard 0.6.6"
+      },
+      {
+        "tag": "v0.6.5",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.6.5.exe",
+            "size": 90358183,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.6.5/LetsDashboard-Setup-0.6.5.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.6.5\n\n- **2027 Season 1:** Added the new iRacing season schedule with 141 series and 1,669 race weeks. The previous season remains available. Series without IDs in the current schedule are matched by name; the calendar can be revised when the final official schedule is available.\n- **Overlay design:** Aligned borders, fonts, drag hints, and value scaling across the 14 game overlays. Fixed opaque widget backgrounds, transparency at different opacity levels, and layouts at multiple sizes.\n- **Inputs and Standing:** Inputs now has enabled-pedal columns, an optional FFB line, and independent opacity. Short brake peaks and ABS segments remain in graph history. Standing shows qualifying grid and class positions before the start, then live positions during the race.\n- **Performance:** Reduced redundant rendering and calculations in Standing, Relative, Session Bar, Wind, and the overlay editor. The pedal graph retains every telemetry sample while batching only the drawing work.\n- **Tray and documentation:** Double-clicking the tray icon restores and focuses the app. Updated feature descriptions, architecture notes, and legal documents in English and Russian.\n",
+        "date": "2026-12-14T21:50:33Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.6.5",
+        "title": "Lets Dashboard 0.6.5"
+      },
+      {
+        "tag": "v0.6.4",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.6.4.exe",
+            "size": 90029530,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.6.4/LetsDashboard-Setup-0.6.4.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.6.4\r\n\r\n\r\n- **Новые оверлеи.** Виджет «Сессия» показывает позицию, прогресс, оставшееся время или круги, инциденты, погоду и контур трассы. Виджет «Медленная машина» предупреждает о машине впереди, показывает расстояние до неё и позволяет настроить дистанцию и пороги скорости.\r\n- **Позиции в заезде.** Standing и Relative обновляют места в классе при обгоне, без ожидания пересечения стартовой линии. Это также уточняет выигранные и потерянные позиции и оценку iRating.\r\n- **Время серии и инпуты.** Во «Времени серии» показаны текущая сессия, оставшиеся минуты или круги и активная стратегия Zapret. Прозрачность фона и линий виджета «Инпуты» в редакторе настраивается отдельно.\r\n- **Архив и длинные заезды.** Ускорены открытие и обновление архива. Во вкладке кругов длинные заезды разбиты на страницы по 100 кругов. Экспорт сессий стал компактнее при сохранении совместимости с импортом; улучшены сохранение длинных гонок и восстановление данных после сбоя записи.\r\n- **Производительность.** Главное окно запускается без ожидания полной загрузки расписания. Сокращены повторные расчёты Dashboard и Dashboard XL, передача телеметрии и работа отключённых устройств. Сохранение кругов и обработка архива меньше нагружают главный процесс.\r\n- **Интерфейс и стабильность.** Исправлены клики по разделам бокового меню и вкладкам GT Neo. Dashboard XL очищает очередь данных при отключении телеметрии, чтобы старые показания не возвращались после сброса.\r\n",
+        "date": "2026-12-04T23:10:34Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.6.4",
+        "title": "Lets Dashboard 0.6.4"
+      },
+      {
+        "tag": "v0.6.3",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.6.3.exe",
+            "size": 89989969,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.6.3/LetsDashboard-Setup-0.6.3.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.6.3\n\n### Что нового с версии 0.6.2\n\n- **Dashboard XL Custom.** Добавлен редактор макета: 25 типов блоков, перемещение и изменение размеров на сетке, пресеты разрешений, дублирование, отмена и повтор действий, предпросмотр и локальное сохранение.\n- **VoCore USB.** В настройках Dashboard XL можно выбрать вывод на монитор или экран VoCore, найти и выбрать устройство, задать поворот изображения. Выбранный экран сохраняется; при отключении приложение ожидает его повторного подключения.\n- **Оверлеи в реплее.** Relative центрируется на пилоте, выбранном камерой, и пересчитывает отрывы. Standing выделяет этого пилота и показывает его класс. При возвращении за руль фокус возвращается на свою машину.\n- **Инпуты.** Добавлены изменение размера и отдельная прозрачность виджета; жёлтые участки ABS сохраняются в истории графика.\n- **Производительность.** Сокращены лишние обновления Dashboard XL и работа с ненужными данными в Minimal. Оптимизированы оверлеи, архив сессий, настройки и передача телеметрии.\n- **Сведения о приложении.** Обновлены описания продукта и правовые документы. Удалены неиспользуемые зависимости старого SDK.\n\nПоддержка VoCore зависит от совместимости USB-экрана; вывод на физическое устройство в рамках подготовки релиза отдельно не проверялся.\n",
+        "date": "2026-12-02T22:18:53Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.6.3",
+        "title": "Lets Dashboard 0.6.3"
+      },
+      {
+        "tag": "v0.6.2",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.6.2.exe",
+            "size": 89067202,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.6.2/LetsDashboard-Setup-0.6.2.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.6.2\n\n### Что нового с версии 0.6.1\n\n- **Обновления.** Приложение проверяет новую версию после запуска и может скачать её в фоне. Установка выполняется по кнопке после завершения заезда или при следующем запуске, когда обновление уже готово. Закрытие окна и сворачивание в трей не запускают установщик. В настройках можно отключить фоновое скачивание.\n- **Окно «Что нового».** После обновления показывается описание изменений на выбранном языке. Его можно повторно открыть из настроек; при переключении русского и английского текст меняется сразу.\n- **Сессии.** Обновлена страница заезда: обзор с погодой и статистикой, сравнение секторов и оптимальный круг. Во вкладке пилотов появились отставания, изменение iRating и выделение лучшего круга.\n- **Dashboard XL.** Добавлен режим ожидания с часами, именем пилота, номером машины и последней сохранённой сессией. Исправлены ведущие нули скорости; Predicted Lap использует лучший круг текущей сессии и соответствующую дельту iRacing.\n- **Оверлеи и сезон.** Обновлены виджеты топлива и времени серии. В графике педалей сохраняются участки с ABS, появились настройки прозрачности. В сезонном графике можно включать линии показателей и выбирать типы сессий; выбор сохраняется.\n- **Производительность.** Видимые оверлеи получают только нужные им группы телеметрии. Уменьшены повторные расчёты и перерисовки Standing, Laps, Wind, Radar и Track Conditions. Оптимизированы чтение сессий, расписаний, кеши, график педалей и обмен с устройствами.\n\n",
+        "date": "2026-12-01T21:11:43Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.6.2",
+        "title": "Lets Dashboard 0.6.2"
+      },
+      {
+        "tag": "v0.6.1",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.6.1.exe",
+            "size": 89096916,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.6.1/LetsDashboard-Setup-0.6.1.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.6.1\n\n### Что нового с версии 0.5.19\n\n- **Русский и английский интерфейс.** В настройках появился выбор языка. Перевод применяется сразу к основному окну, Dashboard XL и оверлеям.\n- **Дашборд.** Обновлены карточка последней гонки, показатели и навигация. В сезонном графике появились погодные данные по завершённым кругам и линия среднего времени круга.\n- **Оверлеи.** Переработана компоновка виджета топлива. Улучшено определение положения машин в радаре и анимация последнего круга в Standing. Исправлены отдельные проблемы отображения Dashboard XL при сворачивании iRacing.\n- **Устройства.** Обновлён интерфейс настройки Simagic GT Neo. Исправлено сохранение общего профиля руля при переходе в гонку. Улучшены повторное подключение устройств и обработка ошибок HID.\n- **Настройки и внешний вид.** Добавлен масштаб интерфейса от 75 до 100%. Унифицированы шрифты и элементы управления, упорядочены настройки. Выключенный монитор ресурсов прекращает сбор показателей.\n- **Надёжность.** Укреплены проверка и миграция настроек, импорт и экспорт архива сессий, ограничения IPC и восстановление окна после ошибок. Уточнены состояния проверки, загрузки и установки обновления.\n\n",
+        "date": "2026-11-27T15:01:32Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.6.1",
+        "title": "Lets Dashboard 0.6.1"
+      },
+      {
+        "tag": "v0.5.19",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.5.19.exe",
+            "size": 88917660,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.5.19/LetsDashboard-Setup-0.5.19.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.5.19\n\n### Что нового\n\n- **Сессии и статистика.** В «Мои круги» возвращена карта трассы рядом с таблицей кругов и секторов. Карта загружается при открытии и сохраняется в небольшом кеше. Восстановлено отображение изменения iRating по следующим сохранённым рейтинговым гонкам того же пилота и дисциплины. Если между ними были гонки вне приложения, показанная разница может включать их результат.\n- **Большой архив.** Список сессий показывает по 100 записей на странице, сохраняя сортировку и фильтры для всей истории. Индекс архива обновляет только изменившиеся файлы и записывает небольшие изменения отдельно; повреждённый индекс можно восстановить из файлов сессий. Расчёт темпа недели использует сводку индекса, а подробные круги загружаются при раскрытии серии.\n- **Сохранение и резервные копии.** Запись сессий переведена в последовательную асинхронную очередь; при штатном выходе приложение дожидается её завершения. Импорт и экспорт архива выполняются в фоновом потоке, экспорт обрабатывает сессии по одной. Сохранён прежний формат резервных копий, повторный импорт пропускает уже существующие сессии.\n- **Дашборд и запуск.** Скрытый дашборд не перечитывает историю до возвращения на вкладку; текущий заезд обновляется отдельно от исторических графиков. Главное окно получает необходимые настройки одним запросом. Инспектор iRacing строит таблицу только при открытии. При сворачивании в трей главное окно может выгружаться после минуты простоя и восстанавливает размер, положение и вкладку при открытии.\n- **Оверлеи и XL.** Исправлен возврат рабочего оверлея после редактора. Радар и расписание заездов реже пересчитывают данные; скрытые виджеты приостанавливают работу и получают свежую телеметрию при показе. Уменьшены повторные измерения высоты, сообщения о состоянии виджетов и записи настроек при перетаскивании. Standing рассчитывает прогноз для видимых строк, а XL Classic и Minimal обновляют только изменившиеся поля.\n- **Телеметрия iRacing.** Отдельный reader запускается при появлении iRacing и освобождается после его закрытия. Обновившиеся группы данных передаются в XL и Unified Overlay без повторной отправки всего снимка; при открытии и смене сессии приходит полный снимок. Снижена повторная обработка соперников и удалена лишняя периодическая отправка результатов.\n- **Устройства.** Сокращены повторные расчёты подсветки GT Neo и Neo X. Панель устройств запрашивает компактный список статусов и прекращает опрос, когда главное окно скрыто; устройства продолжают работать в фоне. Выключенный SIMSONN VAM больше не ставит кадры вибрации в очередь. Редакторы устройств открываются по запросу и сохраняют состояние при переключении вкладок.\n\nИзменения производительности проверены автоматическими сценариями; результат в живой гонке и на физических устройствах зависит от конфигурации компьютера.\n",
+        "date": "2026-11-13T09:35:29Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.5.19",
+        "title": "Lets Dashboard 0.5.19"
+      },
+      {
+        "tag": "v0.5.18",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.5.18.exe",
+            "size": 88885568,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.5.18/LetsDashboard-Setup-0.5.18.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.5.18\n\n- **Dashboard XL.** Добавлен выбор классического и нового макета, а также тестовый режим. В новом макете шкалы оборотов и мигание передачи используют пороги Lovely Car Data. Показаны погода, SoF класса, число участников и оставшееся время для сессий без лимита кругов. XL восстанавливается на сохранённом мониторе, когда он становится доступен.\n- **Сезон серий.** Недельные карточки показывают темп, лучший круг, инциденты, изменение позиций и iRating/Safety Rating. В карточке можно раскрыть график кругов с фильтром по типу сессии. Аномальные времена скрываются только на графике. Расчётная оценка iRating обозначается знаком `≈`.\n- **Сессии.** Текущий заезд отмечается в списке и меню, круги и инциденты обновляются во время записи. В «Моих кругах» появились секторные сплиты и отставание от лучшего круга. Сплиты новых кругов сохраняются и при закрытом оверлее. В истории отображаются серия и тип настроек Open или Fixed, когда доступны данные. Для оценки изменения iRating используется финишная позиция из таблицы результатов, если она сохранена.\n- **Оверлеи.** Исправлены пропуски кругов, нумерация и расчёт секторов при задержках телеметрии. `BEST` и `OPT` учитывают только валидные завершённые круги. Исправлено снятие тегов `OUT LAP` и `PIT` при выходе пилота. Скрытые виджеты приостанавливают обновления и получают свежие данные при показе.\n- **Телеметрия iRacing.** Приложение читает штатную общую память симулятора через нативный модуль. В «Источнике данных» доступны статус, настройки частоты и инспектор. Просмотр реплея больше не создаёт запись заезда и уведомление о её сохранении.\n- **Устройства.** Исправлено соответствие физических кнопок 1–10 и подсветки GT Neo. Градиент продолжает работать во время ожидания iRacing. Редакторы GT Neo, Neo X, EVO Pro и SIMSONN VAM загружаются при открытии, а существующие настройки и профили подхватываются после обновления.\n",
+        "date": "2026-11-12T10:33:39Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.5.18",
+        "title": "Lets Dashboard 0.5.18"
+      },
+      {
+        "tag": "v0.5.17",
+        "assets": [
+          {
+            "name": "LetsDashboard-Setup-0.5.17.exe",
+            "size": 88720399,
+            "url": "https://github.com/leonid-ux/lets-dashboard/releases/download/v0.5.17/LetsDashboard-Setup-0.5.17.exe"
+          }
+        ],
+        "body": "## Lets Dashboard 0.5.17\n\n- **Оверлей кругов.** Переработано отображение времени круга и секторов. Размер виджета подстраивается под число секторов трассы. В редакторе можно выбрать от 1 до 15 отображаемых кругов.\n- **Оверлеи.** Unified Overlay получает актуальные данные при открытии. Исправлено восстановление отображения после выхода из режима редактирования.\n- **История заездов.** Промежуточные результаты сохраняются после завершения круга и при выходе из машины. По завершении сессии приложение дополняет сохранённую запись итоговыми данными.\n- **Simagic GT Neo.** В выбранном профиле можно настроить общие эффекты для нажатия кнопок и вращения энкодеров. Индивидуальные назначения имеют приоритет. Добавлены настройка скорости анимации и плавное затухание бегущих сегментов при вращении.\n",
+        "date": "2026-11-10T11:49:09Z",
+        "url": "https://github.com/leonid-ux/lets-dashboard/releases/tag/v0.5.17",
+        "title": "Lets Dashboard 0.5.17"
+      }
+    ],
+    "checked": "2026-12-28T14:43:40.4975910Z"
+  },
+  "play": {
+    "releases": [
+      {
+        "tag": "v0.2.1",
+        "assets": [
+          {
+            "name": "Lets-Play-0.2.1-android.apk",
+            "size": 5549619,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.2.1/Lets-Play-0.2.1-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.2.1.exe",
+            "size": 104172451,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.2.1/Lets-Play-Setup-0.2.1.exe"
+          }
+        ],
+        "body": "# Lets Play 0.2.1\r\n\r\n- **Воспроизведение между устройствами:** исправлены рассинхронизация трека и состояния play/pause, устаревшие команды при переключении и краткие сбои связи. Открытый список аудиовыходов обновляется автоматически.\r\n- **Коллекции:** бейдж избранного, плейлиста, артиста или альбома; закрытие возвращает очередь ко всей библиотеке без перезапуска текущего трека.\r\n- **Сортировка:** обратное направление по повторному нажатию в избранном и плейлистах, красные кнопки создания плейлистов во всех темах.\r\n- **Windows:** настраиваемые сочетания клавиш и кнопки геймпада в активном окне для паузы, стопа, переключения и перемотки на 10 секунд. Опциональное автоприглушение музыки после 1,5 секунды стороннего звука.\r\n- **Интерфейс:** больше воздуха между заголовками и табами на Windows и Android, уменьшены параллакс и вращение обложек.\r\n\r\n[English changelog](https://github.com/Leonid-ux/lets-play/blob/main/CHANGELOG.eng.md).\r\n",
+        "date": "2026-12-28T14:28:30Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.2.1",
+        "title": "Lets Play 0.2.1"
+      },
+      {
+        "tag": "v0.2.0",
+        "assets": [
+          {
+            "name": "Lets-Play-0.2.0-android.apk",
+            "size": 5540742,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.2.0/Lets-Play-0.2.0-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.2.0.exe",
+            "size": 104157736,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.2.0/Lets-Play-Setup-0.2.0.exe"
+          }
+        ],
+        "body": "# Lets Play 0.2.0\n\n- **Синхронизация:** до пяти устройств, обмен музыкой Windows ↔ Android и Android ↔ Android, QR-подключение, подтверждение передачи и отправка отдельных треков рядом. Улучшены скорость, прогресс и восстановление связи.\n- **Библиотека:** локальное редактирование названия, исполнителя и альбома без изменения исходных файлов, надёжное восстановление каталога и избранного.\n- **Воспроизведение:** эквалайзер с пресетами и графиком, нормализация звука на Windows, сохранение перемешивания и позиции трека, улучшенное переключение аудиовыходов.\n- **Android Auto (экспериментально):** доступ к библиотеке, избранному, плейлистам и «Моей волне», управление музыкой и опциональный экспорт диагностики. Совместимость с магнитолами ещё проверяется.\n- **Windows:** управление закрытием в трей, компактный плеер в меню трея и обновлённый плавающий мини-плеер.\n- **Android:** адаптивные виджеты 4×2, 4×1 и 2×2, управление из шторки, плавная нижняя навигация и корректный возврат из полноэкранного плеера.\n- **Интерфейс и настройки:** единый дизайн Windows и Android, русский и английский языки, группировка настроек, упрощённый режим и единая проверка обновлений.\n- **Стабильность и производительность:** загрузка обложек по мере прокрутки, оптимизация больших библиотек, фоновых операций и памяти; исправлены ошибки поиска, диалогов и состояния подключения.\n\n[English changelog](https://github.com/Leonid-ux/lets-play/blob/main/CHANGELOG.eng.md).\n",
+        "date": "2026-12-28T13:11:15Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.2.0",
+        "title": "Lets Play 0.2.0"
+      },
+      {
+        "tag": "v0.1.5",
+        "assets": [
+          {
+            "name": "Lets-Play-0.1.5-android.apk",
+            "size": 5114015,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.5/Lets-Play-0.1.5-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.1.5.exe",
+            "size": 101219821,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.5/Lets-Play-Setup-0.1.5.exe"
+          }
+        ],
+        "body": "# Lets Play 0.1.5\n\n## 0.1.5 (2026-12-25)\n\n- Перегруппированы настройки: единая шапка, три раздела, интерактивные строки с мягким наведением и единое стеклянное меню темы, данные библиотеки и кэш, состояния синхронизации, меню устройства и раскрываемая история изменений.\n- Единая проверка обновлений автоматически выбирает подписанный OTA или необходимый APK; версии приложения и интерфейса остаются раздельными.\n- Android: виджет 2×2 с обложкой, названием и исполнителем, прогрессом и управлением; элементы адаптируются к доступной высоте.\n- Windows: подготовлена подписанная система OTA для интерфейса без нового установщика; проверка совместимости, применение при перезапуске и откат при неудачном старте.\r\n- Исправлен контур клавиатурного фокуса вкладок настроек; в приложении отображаются только изменения текущей версии.\n\n## 0.1.5 (2026-12-25)\n\n- Reorganized settings with a shared header, three sections, interactive rows with subtle hover and a shared glass theme menu, library statistics and cache, adaptive sync states, device menu and expandable changelog.\n- Unified update checking automatically chooses signed OTA or the required APK; app and interface versions remain separately visible.\n- Android: 2×2 widget with cover art, title and artist, progress and playback controls; content adapts to available height.\n- Windows: signed interface OTA updates without a new installer, compatibility validation, activation on restart and rollback after failed startup.\r\n- Fixed clipped keyboard focus rings on settings tabs; in-app release notes show only the current version.\n",
+        "date": "2026-12-25T06:56:42Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.1.5",
+        "title": "Lets Play 0.1.5"
+      },
+      {
+        "tag": "v0.1.4",
+        "assets": [
+          {
+            "name": "Lets-Play-0.1.4-android.apk",
+            "size": 5107423,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.4/Lets-Play-0.1.4-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.1.4.exe",
+            "size": 101145269,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.4/Lets-Play-Setup-0.1.4.exe"
+          }
+        ],
+        "body": "# Lets Play 0.1.4\n\n## 0.1.4 (2026-12-25)\n\n- **Моя волна:** подборки настроений с коллажами, независимые оценки, сохранение в плейлисты, обновление всех волн с прогрессом; выход из активной волны через бейдж.\n- **Windows:** всплывающий плеер с плавным появлением, закреплением, перетаскиванием, перемоткой и едиными кнопками; ручное открытие из правого и полноэкранного плееров.\n- **Интерфейс:** выровненные шапки и статусы устройств, адаптивное левое меню, сортировка избранного и плейлистов, одинаковые отступы переключения треков, улучшенные скролл и полноэкранный плеер.\n- **Память и производительность:** виртуализация больших списков, уменьшенные обложки, дедупликация и ограничение дискового кэша, освобождение невидимых списков и оверлея; меньше лишних вычислений размытия и анимаций.\n- **Синхронизация и стабильность:** обновляются только изменённые данные, сохраняются очередь и текущий трек; исправлено начальное построение интерфейса при перезагрузке.\n- **Android:** обновление интерфейса 0.1.3 → 0.1.4 через подписанный OTA без переустановки APK. APK 0.1.4 доступен для новых установок.\n\n## 0.1.4 (2026-12-25)\n\n- **My Wave:** mood collections with cover collages, independent track ratings, saving as playlists, refreshing all waves with progress, and exiting the active wave using its badge.\n- **Windows:** track-change mini-player overlay with smooth animation, pinning, dragging, seeking and shared controls; open it manually from docked and fullscreen players.\n- **Interface:** aligned headers and device badges, adaptive sidebar, favorite and playlist sorting, equal transport button spacing, improved scrolling and fullscreen player.\n- **Memory and performance:** virtualized large track lists, sized artwork thumbnails, deduplicated and bounded disk cache, inactive list and overlay cleanup, fewer unnecessary blur and animation computations.\n- **Synchronization and reliability:** update only changed data, preserve the queue and current track, and fix initial layout after reload.\n- **Android:** signed web OTA update from 0.1.3 to 0.1.4 without reinstalling the APK. The 0.1.4 APK is available for fresh installs.\n",
+        "date": "2026-12-24T22:54:19Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.1.4",
+        "title": "Lets Play 0.1.4"
+      },
+      {
+        "tag": "v0.1.3",
+        "assets": [
+          {
+            "name": "Lets-Play-0.1.3-android.apk",
+            "size": 5090835,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.3/Lets-Play-0.1.3-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.1.3.exe",
+            "size": 101125837,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.3/Lets-Play-Setup-0.1.3.exe"
+          }
+        ],
+        "body": "# Lets Play 0.1.3\n\n## 0.1.3 (2026-12-24)\n\n- **Обновления:** подписанные OTA-обновления интерфейса Android без установки нового APK, проверка целостности и автоматический откат при ошибке; отдельные версии APK и интерфейса.\n- **Интерфейс:** уведомления об обновлении с прогрессом на Windows и Android, плавное скрытие шапки при прокрутке Android, новые иконки приложения и компактный фирменный знак.\n- **Производительность:** ускорено сканирование и фильтрация библиотеки, синхронизация метаданных; снижена нагрузка в фоне и на паузе, оптимизировано добавление в избранное и анализ «Моей волны».\n- **Стабильность Windows:** резервные копии состояния и настроек, автоматическое восстановление интерфейса после сбоя, повторная проверка связи и аудиовыхода после сна.\n- **Воспроизведение:** при удалении текущего трека автоматически включается следующий в очереди; другие удаления не прерывают музыку.\n\n## 0.1.3 (2026-12-24)\n\n- **Updates:** signed Android web interface OTA updates without installing another APK, integrity checks and automatic rollback; separate APK and interface versions.\n- **Interface:** update banners with progress on Windows and Android, smooth scrolling header on Android, new launcher icons and a compact brand mark.\n- **Performance:** faster library indexing, filtering and metadata synchronization; reduced idle/background work, optimized favorites and My Wave analysis.\n- **Windows reliability:** local state and preference backups, automatic renderer recovery, reconnection and audio output checks after resume.\n- **Playback:** deleting the current track advances to the next queued track; deleting other tracks does not interrupt playback.\n",
+        "date": "2026-12-24T19:59:59Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.1.3",
+        "title": "Lets Play 0.1.3"
+      },
+      {
+        "tag": "v0.1.2",
+        "assets": [
+          {
+            "name": "Lets-Play-0.1.2-android.apk",
+            "size": 4055405,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.2/Lets-Play-0.1.2-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.1.2.exe",
+            "size": 98539073,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.2/Lets-Play-Setup-0.1.2.exe"
+          }
+        ],
+        "body": "# Lets Play 0.1.2\r\n\r\n## Русский\r\n\r\n- Исправлено автономное воспроизведение Windows и Android после потери связи: устаревший удалённый режим больше не блокирует локальную библиотеку; сопряжение и файлы сохраняются.\r\n- Android возвращается к системному аудиовыходу при недоступности выбранного маршрута без остановки запуска трека.\r\n\r\n## English\r\n\r\n- Fixed standalone Windows and Android playback after disconnecting: stale remote mode no longer blocks the local library; pairing and files are preserved.\r\n- Android falls back to the system audio output if the selected route is unavailable, without interrupting track startup.\r\n\r\n",
+        "date": "2026-12-24T18:01:21Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.1.2",
+        "title": "Lets Play 0.1.2"
+      },
+      {
+        "tag": "v0.1.1",
+        "assets": [
+          {
+            "name": "Lets-Play-0.1.1-android.apk",
+            "size": 4054881,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.1/Lets-Play-0.1.1-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.1.1.exe",
+            "size": 98538770,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.1/Lets-Play-Setup-0.1.1.exe"
+          }
+        ],
+        "body": "# Lets Play 0.1.1\r\n\r\n## Русский\r\n\r\n- **Интерфейс:** адаптивные растягиваемые панели Windows, полноэкранный и нижний плееры, единый Liquid Glass, сохранение геометрии окна.\r\n- **Библиотека и поиск:** общие вкладки и карточки исполнителей и альбомов, поиск с учётом опечаток и транслитерации, оптимизация прокрутки и фильтрации без скачков.\r\n- **Моя волна:** общий фон приложения, единый полноэкранный плеер, переключение настроений и очередь.\r\n- **Android:** свайп вниз для сворачивания, перелистывание обложек, скрываемые панели навигации, улучшенный поиск с клавиатурой, обновлённая иконка и исправление пустого экрана при запуске.\r\n- **Воспроизведение и устройства:** двусторонний выбор аудиовыходов сопряжённых ПК и Android, единое управление, улучшенная производительность и стабильность.\r\n\r\n## English\r\n\r\n- **Interface:** responsive resizable Windows panels, full and bottom players, consistent Liquid Glass styling, and saved window geometry.\r\n- **Library and search:** unified artist and album tabs and cards, typo-tolerant and transliterated search, smoother scrolling and filtering without layout jumps.\r\n- **My Wave:** shared app background, unified fullscreen player, mood switching and queue.\r\n- **Android:** swipe down to minimize, swipe between covers, hide-on-scroll navigation, improved keyboard search, refreshed app icon and a fix for the blank startup screen.\r\n- **Playback and devices:** two-way audio output selection on paired Windows and Android devices, consistent controls, improved performance and stability.\r\n",
+        "date": "2026-12-24T17:01:50Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.1.1",
+        "title": "Lets Play 0.1.1"
+      },
+      {
+        "tag": "v0.1.0",
+        "assets": [
+          {
+            "name": "Lets-Play-0.1.0-android.apk",
+            "size": 4032264,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.0/Lets-Play-0.1.0-android.apk"
+          },
+          {
+            "name": "Lets-Play-Setup-0.1.0.exe",
+            "size": 92653241,
+            "url": "https://github.com/leonid-ux/lets-play/releases/download/v0.1.0/Lets-Play-Setup-0.1.0.exe"
+          }
+        ],
+        "body": "## First release / Первый выпуск\n\nЛокальная музыкальная библиотека для Windows и Android: офлайн-плеер, избранное, альбомы и плейлисты, «Моя волна», защищённая двусторонняя синхронизация по локальной сети и Android-виджеты.\n\n- Windows x64: `Lets-Play-Setup-0.1.0.exe` (пока без сертификата Authenticode, поэтому SmartScreen может показать предупреждение).\n- Android 7.0+: `Lets-Play-0.1.0-android.apk` (подписан постоянным ключом релиза).\n- Тестовый debug APK нельзя обновить этим релизом поверх существующей установки из-за различия подписей. Перед переходом сохраните настройки и плейлисты; не удаляйте приложение без резервной копии.\n\nThis is the initial release. Download the installer for your platform. GitHub's automatic source archives contain documentation and screenshots only; project source is not published.\n\n[Changelog EN](https://github.com/leonid-ux/lets-play/blob/main/CHANGELOG.eng.md) · [Changelog RU](https://github.com/leonid-ux/lets-play/blob/main/CHANGELOG.ru.md)\r\n",
+        "date": "2026-12-24T13:10:57Z",
+        "url": "https://github.com/leonid-ux/lets-play/releases/tag/v0.1.0",
+        "title": "Lets Play 0.1.0"
+      }
+    ],
+    "checked": "2026-12-28T14:43:41.6800107Z"
+  }
+}
